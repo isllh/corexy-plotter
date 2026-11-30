@@ -1,5 +1,18 @@
-Quantity,Part,Order Total,Retailer,Link,Notes
-1,12mm 400x340mm Medite Premier MDF,£18.88,cutmy,https://www.cutmy.co.uk/mdf-product/,inc shipping
-1, 4pc 6.2mm 300mm Aluminium Extrusion Black,£12.33,Amazon,https://www.amazon.co.uk/gp/product/B0BYHS2Z2Z/,not inc shipping
-2, Stepper Motor 42-23 1.5A-3.8V,£21,Amazon,https://www.amazon.co.uk/gp/product/B0C36D34F5/,not inc shipping
-1, Open Ended Timing Belt 10mm 4m 5mm pitch,£8.49,Amazon,https://www.amazon.co.uk/sourcing-map-Timing-Length-Synchronous/dp/B0FPLPGTBW/,not inc shipping
+Number,Part,Pcs,Qty,Price(GBP),Price(USD),Retailer,Link,Notes
+1,M3x8mm Socket Cap Head Bolts,20,1,4.99,6.50,Amazon,https://www.amazon.co.uk/dp/B08GYF9PPG,
+2,M5 Hex Socket Cap Bolts and Nuts Set,608,1,7.99,10.41,Amazon,https://www.amazon.co.uk/dp/B0GVK3M3MW,
+3,M5 Nylock Nuts,25,1,4.03,5.25,Amazon,https://www.amazon.co.uk/dp/B0BJZM3B5R,
+4,2020x300mm Aluminium Extrusion V Slot,4,1,13.99,18.22,Amazon,https://www.amazon.co.uk/dp/B0B9FDGZM8,
+5,GT2 20T 5mm Bore 6mm Timing Pulley,1,1,8.99,11.71,Amazon,https://www.amazon.co.uk/dp/B0HB5QRTQ8,
+6,M3 Brass Heat Set Inserts,50,1,5.48,7.14,Amazon,https://www.amazon.co.uk/dp/B0DFBTB5LN,
+7,GT2 20T 5mm Bore 6mm Idler Pulley Toothless,5,1,6.79,8.84,Amazon,https://www.amazon.co.uk/dp/B084P3XS48,
+8,M5 T Slot Nuts,30,1,4.49,5.85,Amazon,https://www.amazon.co.uk/dp/B0GVKD4FFM,
+9,5x10mm M5 Penny Washers,140,1,4.56,5.94,Amazon,https://www.amazon.co.uk/dp/B0G34ZTG36,
+10,1.5A 3.8V NEMA 17 Stepper Motor,1,2,21.00,27.35,Amazon,https://www.amazon.co.uk/dp/B0C36D34F5,Price for both motors
+11,Aluminium Gantry Plate,4,1,26.99,35.15,Amazon,https://www.amazon.co.uk/dp/B0F1392WVT,
+12,GT2 5m Timing Belt Kit,1,1,12.95,16.87,Amazon,https://www.amazon.co.uk/dp/B08SWTSG2K,
+
+,Subtotal,,,122.25,159.21,,,
+,Shipping,,,Amazon Prime: FREE,,,
+,Promotion applied,,,-2.40,-3.13,,,
+,Total billed,,,119.85,156.08,,,
