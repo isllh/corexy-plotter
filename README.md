@@ -1,7 +1,7 @@
 # ESP32 CoreXY Pen Plotter
 Fallen
 
-Custom postcards with CoreXY pen plotter, ESP32 based, interactive with iPad interface (hopefully)
+Custom postcards with CoreXY pen plotter, ESP32 based.
 
 I decided to make this project as I have always had a deep interest in art and design. Engineering, as an intersection between design and science, allows me to work on mechanically curious and creative projects.
 
