@@ -9,8 +9,8 @@ Number,Part,Pcs,Qty,Price(GBP),Price(USD),Retailer,Link,Notes
 8,M5 T Slot Nuts,30,1,4.49,5.85,Amazon,https://www.amazon.co.uk/dp/B0GVKD4FFM,
 9,NEMA 17 Stepper Motors,1,2,21.00,27.35,Amazon,https://www.amazon.co.uk/dp/B0C36D34F5,Price includes both motors
 10,GT2 Timing Belt Kit,1,1,12.95,16.87,Amazon,https://www.amazon.co.uk/dp/B08SWTSG2K,
-11,ELEGOO PLA+ Black Filament 1.75mm 1kg,1,1,13.99,18.22,Amazon,https://www.amazon.co.uk/dp/B0F4436SSP,
-12,Befenybay Small V-Wheel Carriage,1,3,53.97,70.29,Amazon,https://www.amazon.co.uk/dp/B0813CV954,17.99 GBP each
+11,PLA+ Black Filament 1.75mm 1kg,1,1,13.99,18.22,Amazon,https://www.amazon.co.uk/dp/B0F4436SSP,
+12,Small V-Wheel Carriage,1,3,53.97,70.29,Amazon,https://www.amazon.co.uk/dp/B0813CV954,17.99 GBP each
 ,Subtotal,,,158.66,206.65,,,Prices are line totals; USD estimates at GBP 1 = USD 1.3024; USD totals sum rounded rows
 ,Shipping,,,0.00,0.00,,,
 ,Promotion,,,-2.40,-3.13,,,From Amazon
